@@ -1,0 +1,39 @@
+body {
+    background: url("./namek.jpg");
+
+}
+.contenedor {
+    display: grid;
+    width: 100%;
+    height: 100%;
+    align-content: center;
+    
+    grid-template-areas:
+    "imagen cabecera"
+    "competencias cuerpo"
+    ;
+    grid-template-columns: 12% 88%;
+    grid-template-rows: 1fr 3fr;
+}
+.cabecera {
+    grid-area: cabecera;
+    text-align: left;
+
+}
+.imagen {
+    grid-area: imagen;
+}
+.competencias {
+    grid-area: competencias;
+    height: 100%;
+
+}
+.cuerpo {
+    grid-area: cuerpo;
+}
+#comp {
+    vertical-align: text-top;
+  border-radius: 5px;
+  
+  background-color: rgb(151, 228, 89);  
+}
